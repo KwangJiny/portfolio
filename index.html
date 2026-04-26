@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">MKJ</a>
+        <ul class="nav-menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+        <!-- 버튼 ID 확인 -->
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- 히어로 섹션 (첫인상) -->
+<section class="hero container">
+    <div class="hero-content">
+         <h1>현장의 문제를 <br><span class="highlight">AI와 코딩으로 자동화</span>하는<br>운영 전문가 명광진입니다.</h1>
+    <p>
+        전통적인 사무 업무와 운영의 비효율을 그대로 두지 않습니다.<br>
+        AI 도구를 활용해 반복 업무를 줄이는 커스텀 툴을 직접 제작합니다.
+    </p>
+    <div class="hero-btns">
+        <a href="#projects" class="btn primary">업무 자동화 사례</a>
+        <a href="#contact" class="btn secondary">협업 제안하기</a>
+    </div>
+    </div>
+    <div class="hero-image">
+        <div class="image-placeholder"><img src="assets/images/mkj.jfif" alt="내 프로필 사진" class="profile-img"></div>
+    </div>
+</section>
+
+<!-- 기술 스택 (Skills) -> 솔루션 역량으로 변경 -->
+<section class="skills container">
+    <h2 class="section-title">보유 솔루션 역량</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>AI-Driven Dev</h3>
+            <p>AI(ChatGPT, Cursor)를 활용한 <br>빠른 프로토타입 제작 및 문제 해결</p>
+        </div>
+        <div class="skill-card">
+            <h3>Ops Automation</h3>
+            <p>IDC 운영 및 관제 업무용 <br>모니터링 보조 툴 제작</p>
+        </div>
+        <div class="skill-card">
+            <h3>Office Efficiency</h3>
+            <p>단순 반복 <br>사무 업무 자동화 스크립트 작성</p>
+        </div>
+    </div>
+</section>
+
+<!-- About 섹션 -->
+<section id="about" class="about container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-wrapper">
+        <div class="about-left">
+            <div class="highlight-box">
+                <p>"코딩하는 사무직이 <br>현장의 비효율을 <br><span class="highlight">솔루션</span>으로 바꿉니다."</p>
+            </div>
+        </div>
+        <div class="about-right">
+            <h3>관제 현장에서 시작된 자동화의 가치</h3>
+            <p>
+                단순히 코드가 좋아서 시작한 개발이 아닙니다. IDC 운영과 관제 현장에서 매일 반복되는 
+                수동 업무와 로그 대조 작업의 비효율을 직접 겪으며, 이를 해결하기 위해 AI를 도구로 잡았습니다.
+            </p>
+            <p>
+                저는 전문 개발자보다 현장의 언어를 더 잘 이해하며, 
+                거창한 시스템보다 **'지금 당장 업무 시간을 줄여주는 실용적인 툴'**을 만드는 데 집중합니다.
+            </p>
+            <ul class="about-points">
+                <li><strong>현장 밀착형:</strong> 실제 운영 프로세스의 병목 지점을 정확히 파악</li>
+                <li><strong>도구 활용:</strong> AI(Cursor, GPT)를 활용한 압도적인 구현 속도</li>
+                <li><strong>문제 해결:</strong> 반복 업무 0%를 목표로 하는 자동화 마인드</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Projects 섹션 -->
+<section id="projects" class="projects container">
+    <h2 class="section-title">실무 자동화 사례</h2>
+    <div class="projects-grid">
+        
+        <!-- 프로젝트 1: 운영 관제 자동화 -->
+        <div class="project-card">
+            <div class="project-tag">IDC 운영</div>
+            <div class="project-info">
+                <h3>실시간 장애 알림 봇</h3>
+                <p class="project-desc">매번 수동으로 확인하던 서버 상태 로그를 자동 모니터링하여 장애 발생 시 즉시 메신저로 알림을 보냅니다.</p>
+                <ul class="project-features">
+                    <li><span>효과</span> 수동 점검 시간 일 1시간 → 0분 단축</li>
+                    <li><span>기술</span> Node.js, AI(Cursor), Webhook</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 프로젝트 2: 사무 자동화 -->
+        <div class="project-card">
+            <div class="project-tag">사무 효율화</div>
+            <div class="project-info">
+                <h3>엑셀 데이터 자동 통합 툴</h3>
+                <p class="project-desc">여러 부서에서 제각각 들어오는 엑셀 파일을 하나로 취합하고 중복 데이터를 제거하는 자동화 스크립트입니다.</p>
+                <ul class="project-features">
+                    <li><span>효과</span> 복잡한 수기 작업 90% 이상 자동화</li>
+                    <li><span>기술</span> Node.js, AI, ExcelJS</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
